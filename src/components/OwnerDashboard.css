@@ -765,3 +765,86 @@
   background: linear-gradient(135deg, #fff5e8, #f8e6d2);
   color: #ed6e0d;
 }
+
+/* =========================================
+   OWNER DASHBOARD — DARK MODE FIX
+   ========================================= */
+
+[data-theme="dark"] .owner-dashboard {
+  --owner-muted: #94a3b8;
+  --owner-border: #293241;
+  --owner-grid: rgba(148, 163, 184, 0.12);
+  --owner-tooltip: #171d29;
+
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .owner-kpi-card,
+[data-theme="dark"] .owner-card {
+  background: var(--bg-card, #13151c);
+  border-color: var(--border-color, #293241);
+  box-shadow: none;
+}
+
+[data-theme="dark"] .owner-refresh-button {
+  background: var(--bg-card, #13151c);
+  color: var(--text-primary);
+  border-color: var(--border-color, #293241);
+}
+
+[data-theme="dark"] .owner-weather-grid > div {
+  background: rgba(255, 255, 255, 0.025);
+  border-color: var(--border-color, #293241);
+}
+
+[data-theme="dark"] .owner-kpi-icon,
+[data-theme="dark"] .owner-insight-icon {
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+}
+
+[data-theme="dark"] .owner-kpi-icon.green,
+[data-theme="dark"] .owner-insight-icon {
+  background: rgba(22, 163, 106, 0.14);
+  color: #4adea0;
+}
+
+[data-theme="dark"] .owner-kpi-icon.blue {
+  background: rgba(77, 131, 233, 0.15);
+  color: #8bb4ff;
+}
+
+[data-theme="dark"] .owner-kpi-icon.purple {
+  background: rgba(150, 112, 233, 0.15);
+  color: #b99aff;
+}
+
+[data-theme="dark"] .owner-kpi-icon.orange {
+  background: rgba(230, 154, 54, 0.15);
+  color: #ffc078;
+}
+
+[data-theme="dark"] .owner-weather-grid svg {
+  background: rgba(230, 154, 54, 0.13);
+  color: #ffc078;
+}
+
+[data-theme="dark"] .owner-insight-card {
+  background: rgba(22, 163, 106, 0.06);
+  border-color: rgba(22, 163, 106, 0.2);
+}
+
+[data-theme="dark"] .owner-record-label {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-secondary);
+}
+
+[data-theme="dark"] .owner-chart-footer {
+  border-color: var(--border-color, #293241);
+}
+
+[data-theme="dark"] .owner-empty-state,
+[data-theme="dark"] .owner-loading,
+[data-theme="dark"] .owner-error {
+  color: var(--text-secondary);
+}
