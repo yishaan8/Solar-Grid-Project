@@ -88,3 +88,22 @@ npm run dev
 npm run build
 ```
 Generates production assets in `dist/` with optimized chunking and CSS minification.
+
+
+## Live Deployment
+
+The SolarGrid AI platform is deployed and accessible online.
+
+| Component | Live URL |
+|---|---|
+| Frontend | https://solar-grid-project.onrender.com |
+| Backend API | https://solargrid-api-b72u.onrender.com |
+| API Documentation | https://solargrid-api-b72u.onrender.com/docs |
+
+### Access the Application
+
+- **Live Application:** [SolarGrid AI](https://solar-grid-project.onrender.com)
+- **Backend API:** [SolarGrid API](https://solargrid-api-b72u.onrender.com)
+- **Swagger Documentation:** [Explore API Endpoints](https://solargrid-api-b72u.onrender.com/docs)
+
+
